@@ -72,7 +72,7 @@ export const projects = [
 export const socialLinks = [
   { label: "LinkedIn", href: "https://linkedin.com/in/daw4ve" },
   { label: "Dribbble", href: "https://dribbble.com/DaW4ve" },
-  { label: "Resume", href: "/Anirudh_Bhat_Resume_2026.pdf" },
+  { label: "Resume", href: "/resume" },
 ];
 
 export const BARCODE_WIDTHS = [3,1.5,3,1.5,3,3,1.5,3,1.5,1.5,3,1.5,3,3,1.5,1.5,3,3,1.5,3,1.5,1.5,3,3,1.5,3,1.5,3];

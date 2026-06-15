@@ -70,11 +70,11 @@ export default function Contact() {
             {/* Action buttons */}
             <div className="flex flex-col gap-[10px]">
               <a
-                href="mailto:hello@dawave.in"
+                href="mailto:coolanirudh3@gmail.com"
                 data-cursor="Email"
                 className="flex items-center justify-center py-[13px] bg-[#D30AD7] rounded-full text-[14px] font-medium text-white hover:bg-[#A808AB] transition-colors duration-150"
               >
-                hello@dawave.in
+                coolanirudh3@gmail.com
               </a>
               <div className="flex gap-[10px]">
                 <a

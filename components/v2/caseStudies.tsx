@@ -24,7 +24,7 @@ export function MediumCta({ url }: { url: string }) {
 
 export function ContactCta() {
   return (
-    <a href="mailto:hello@dawave.in" className="v2-medium-cta">
+    <a href="mailto:coolanirudh3@gmail.com" className="v2-medium-cta">
       Want the long version? Get in touch →
     </a>
   );

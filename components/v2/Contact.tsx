@@ -2,6 +2,9 @@
 
 import { useRef, useCallback, useState, useEffect } from "react";
 
+const EMAIL = "coolanirudh3@gmail.com";
+const SUBJECT = "Hello from your portfolio";
+
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 const easeIn = (t: number) => t * t;
 const easeOut = (t: number) => 1 - (1 - t) * (1 - t);
@@ -269,8 +272,9 @@ export default function Contact() {
                 return;
               }
               const fd = new FormData(e.currentTarget);
-              const message = fd.get("message");
-              window.location.href = `mailto:hello@dawave.in?subject=${encodeURIComponent("Hello from your portfolio")}&body=${encodeURIComponent(String(message))}`;
+              const message = String(fd.get("message") ?? "");
+              // Open the visitor's default email client (works with any client).
+              window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(SUBJECT)}&body=${encodeURIComponent(message)}`;
             }}
           >
             <div className="v2-bp-form-field">

@@ -2742,3 +2742,88 @@
     box-shadow: 0 0 22px color-mix(in srgb, var(--color-brand) 65%, transparent);
   }
 }
+
+/* ===== Resume page ===== */
+.resume-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: var(--v2-bg);
+  color: var(--v2-text-primary);
+}
+
+.resume-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px clamp(16px, 4vw, 40px);
+  border-bottom: 1px solid var(--v2-border);
+  background: color-mix(in srgb, var(--v2-bg) 85%, transparent);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.resume-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.resume-link {
+  font-family: "Rubik", sans-serif;
+  font-size: 0.9rem;
+  color: var(--v2-text-secondary);
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 999px;
+  transition: color var(--v2-transition), background var(--v2-transition);
+}
+
+.resume-link:hover {
+  color: var(--v2-text-primary);
+  background: var(--v2-bg-tag);
+}
+
+.resume-download {
+  font-family: "Rubik", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--v2-bg);
+  background: var(--v2-text-primary);
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 999px;
+  transition: transform 0.15s ease, opacity var(--v2-transition);
+}
+
+.resume-download:hover {
+  transform: translateY(-1px);
+  opacity: 0.9;
+}
+
+.resume-viewer {
+  flex: 1;
+  min-height: 0;
+}
+
+.resume-viewer iframe {
+  width: 100%;
+  height: 100%;
+  min-height: calc(100dvh - 65px);
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 520px) {
+  .resume-bar {
+    flex-wrap: wrap;
+  }
+  .resume-link,
+  .resume-download {
+    font-size: 0.82rem;
+  }
+}
+

@@ -19,7 +19,7 @@ export default function Footer() {
           </span>
           <div className="flex items-center gap-[24px]">
             <a
-              href="mailto:hello@dawave.in"
+              href="mailto:coolanirudh3@gmail.com"
               className="inline-flex items-center justify-center px-[20px] py-[10px] bg-[#D30AD7] rounded-full text-[14px] leading-[20px] font-medium text-white hover:bg-[#A808AB] transition-colors duration-150"
             >
               Get in touch
