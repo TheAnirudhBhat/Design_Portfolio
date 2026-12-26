@@ -1,27 +1,21 @@
 import Link from "next/link";
 import "../../v2.css";
-import {
-  XtraCaseStudyContent,
-  getProject,
-} from "@/components/v2/caseStudies";
+import { XtraCaseStudyContent, getProject } from "@/components/v2/caseStudies";
 
 export const metadata = {
   title: "Xtra — Case Study · Anirudh Bhat",
 };
 
-function XtraCaseStudy() {
-  const accent = getProject("xtra")?.color ?? "var(--v2-accent)";
+export default function XtraCaseStudy() {
+  const accent = getProject("xtra")?.accent;
   return (
-    <div className="v2-case-page" style={{ ["--v2-accent" as string]: accent }}>
-      <div className="v2-case-topbar">
-        <Link href="/" className="v2-case-back">
-          ← Back to portfolio
+    <main style={accent ? ({ "--accent": accent } as React.CSSProperties) : undefined}>
+      <XtraCaseStudyContent />
+      <div className="v2-case">
+        <Link href="/" className="v2-case-back v2-case-back--bottom">
+          ← Back to home
         </Link>
-        <span className="v2-case-eyebrow">Case study</span>
       </div>
-      <XtraCaseStudyContent standalone />
-    </div>
+    </main>
   );
 }
-
-export default XtraCaseStudy;
