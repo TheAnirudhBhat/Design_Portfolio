@@ -144,7 +144,7 @@ export function EpfoCaseStudyContent() {
           </p>
           <div className="v2-case-stats">
             <div><strong>7%→12%</strong><span>conversion</span></div><div><strong>+30%</strong><span>retention</span></div>
-            <div><strong>+12%</strong><span>conversion lift</span></div>
+            
           </div>
         </header>
 
@@ -228,8 +228,7 @@ export function XtraCaseStudyContent() {
             financial products — lifting retention by 30%.
           </p>
           <div className="v2-case-stats">
-            <div><strong>₹150Cr+</strong><span>AUM</span></div>
-            <div><strong>7%→12%</strong><span>conversion</span></div><div><strong>+30%</strong><span>retention</span></div>
+            <div><strong>₹150Cr+</strong><span>AUM</span></div><div><strong>FD · Bonds · P2P</strong><span>Xtra products</span></div>
           </div>
         </header>
 
