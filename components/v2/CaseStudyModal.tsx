@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { caseContentById, getProject } from "./caseStudies";
 
@@ -19,7 +19,7 @@ type Props = {
 
 const MODAL_MAX_W = 1080;
 
-export default function CaseStudyModal({ caseId, origin, onClose }: Props) {
+export default function CaseStudyModal({ caseId, origin, onClose }: Props) { const [expanded, setExpanded] = useState(false); const touchY = useRef<number | null>(null); useEffect(() => { setExpanded(false); }, [caseId]); const isMobile = () => typeof window !== "undefined" && window.innerWidth <= 768;
   useEffect(() => {
     if (!caseId) return;
     const prevOverflow = document.body.style.overflow;
@@ -64,7 +64,7 @@ export default function CaseStudyModal({ caseId, origin, onClose }: Props) {
           transition={{ duration: 0.5, ease: [0.4, 0, 0.2, 1] }}
         >
           <motion.div
-            className="v2-case-modal"
+            className={`v2-case-modal${expanded ? " v2-case-modal--expanded" : ""}`} onScroll={(e) => { if (isMobile() && e.currentTarget.scrollTop > 24) setExpanded(true); }} onWheel={(e) => { if (!isMobile()) return; if (e.deltaY > 0) setExpanded(true); else if (e.deltaY < 0 && e.currentTarget.scrollTop <= 0) { if (expanded) setExpanded(false); else onClose(); } }} onTouchStart={(e) => { touchY.current = e.touches[0]?.clientY ?? null; }} onTouchMove={(e) => { if (!isMobile() || touchY.current === null) return; const delta = touchY.current - (e.touches[0]?.clientY ?? touchY.current); if (delta > 24) setExpanded(true); else if (delta < -64 && e.currentTarget.scrollTop <= 0) { if (expanded) setExpanded(false); else onClose(); } }}
             onClick={(e) => e.stopPropagation()}
             role="dialog"
             aria-modal="true"
