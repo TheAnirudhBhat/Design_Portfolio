@@ -28,7 +28,7 @@ export const projects = [
     impact: "4.5x",
     impactLabel: "faster onboarding",
     tags: ["Consumer Fintech", "Payments"],
-    sub: "slice · 2025–Present",
+    sub: "MobiKwik",
     stats: [
       { value: "4.5x", label: "faster onboarding" },
       { value: "+18%", label: "first txn rate" },
