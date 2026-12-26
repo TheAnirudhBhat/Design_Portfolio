@@ -2,7 +2,7 @@ export const projects = [
   {
     id: "lens",
     title: "LENS",
-    subtitle: "How one schema replaced 30+ credit-card layouts.",
+    subtitle: "One dashboard for all your bank accounts.",
     role: "Lead Product Designer · MobiKwik",
     href: "/work/lens",
     mediumUrl: "https://medium.com/mbk-blog/mobikwik-lens-a-product-design-case-study-79592d4e9a00",
@@ -10,7 +10,7 @@ export const projects = [
     image: "/images/projects/lens-cover.jpg",
     impact: "10M+",
     impactLabel: "users impacted",
-    tags: ["Product Design", "Credit"],
+    tags: ["Product Design", "Banking"],
     sub: "MobiKwik · 2023–2024",
     stats: [
       { value: "10M+", label: "users impacted" },
