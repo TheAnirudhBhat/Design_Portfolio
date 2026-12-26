@@ -105,8 +105,7 @@ export function UpiCaseStudyContent() {
             Showing the user upfront how few steps remained — and what was
             happening in the background — turned a black-box wait into a
             visible journey. Coupled with parallel network calls and
-            optimistic UI on safe steps, total time-on-flow dropped from
-            ~90 seconds to ~20 seconds.
+            optimistic UI on safe steps.
           </p>
         </section>
 
