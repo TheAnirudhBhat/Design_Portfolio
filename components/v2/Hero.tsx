@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 
 const fullText =
-  "I design money products at consumer scale. Currently at slice, previously at MobiKwik. My work lives where complex financial systems meet first-time users, turning dense schemas, regulatory edges, and money anxiety into products 10M+ people actually use.";
+  "I turn complex financial systems into products first-time users trust. Currently at slice.";
 
 export default function Hero() {
   const [displayed, setDisplayed] = useState("");
