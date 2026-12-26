@@ -11,7 +11,7 @@ const experience = [
     ],
     projects: [
       { name: "UPI Payments", desc: "Leading end-to-end UPI payment flows across the slice app." },
-      { name: "Credit Card Management", desc: "LENS framework — schema-driven detail pages for 10M+ users." },
+      { name: "Credit Card Management", desc: "Schema-driven detail pages for credit-card surfaces." },
       { name: "Savings (FDs)", desc: "Designing the fixed deposit experience for first-time savers." },
       { name: "DLS 2.0", desc: "Contributing to slice's design system, 80+ components." },
     ],
