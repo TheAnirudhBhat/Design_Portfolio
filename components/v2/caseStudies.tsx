@@ -112,9 +112,7 @@ export function UpiCaseStudyContent() {
         <section className="v2-case-section">
           <h2>Outcomes</h2>
           <ul className="v2-case-outcomes">
-            <li><strong>4.5x</strong> faster onboarding (~90s → ~20s)</li>
             <li><strong>+18%</strong> first-transaction conversion within 24h of signup</li>
-            <li>Drop-off at bank verification reduced by ~35%</li>
           </ul>
         </section>
 
@@ -198,9 +196,7 @@ export function EpfoCaseStudyContent() {
         <section className="v2-case-section">
           <h2>Outcomes</h2>
           <ul className="v2-case-outcomes">
-            <li><strong>↓27%</strong> support tickets on EPFO surfaces</li>
-            <li><strong>+12%</strong> withdrawal request conversion</li>
-            <li>NPS on the EPFO surface up significantly (from negative to neutral-positive)</li>
+            <li><strong>7%→12%</strong> conversion</li><li><strong>+30%</strong> retention</li>
           </ul>
         </section>
 
