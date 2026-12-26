@@ -25,12 +25,10 @@ export const projects = [
     href: "/work/upi-onboarding",
     accent: "#10B981",
     image: "/images/projects/upi-cover.jpg",
-    impact: "4.5x",
-    impactLabel: "faster onboarding",
+    impact: "+18%", impactLabel: "first txn rate",
     tags: ["Consumer Fintech", "Payments"],
     sub: "MobiKwik",
     stats: [
-      { value: "4.5x", label: "faster onboarding" },
       { value: "+18%", label: "first txn rate" },
     ],
   },
@@ -43,13 +41,11 @@ export const projects = [
     mediumUrl: "https://medium.com/@coolanirudh/epfo-a-product-design-case-study-45dbfbb93885",
     accent: "#3B82F6",
     image: "/images/projects/epfo-cover.jpg",
-    impact: "27%",
-    impactLabel: "fewer support tickets",
+    impact: "7%→12%", impactLabel: "conversion",
     tags: ["Platform Design", "Banking"],
     sub: "MobiKwik · 2024",
     stats: [
-      { value: "27%", label: "fewer support tickets" },
-      { value: "12%", label: "conversion lift" },
+      { value: "7%→12%", label: "conversion" }, { value: "+30%", label: "retention" },
     ],
   },
   {
@@ -63,8 +59,7 @@ export const projects = [
     tags: ["Savings", "Banking"],
     sub: "MobiKwik · 2023–2024",
     stats: [
-      { value: "₹150Cr+", label: "AUM" },
-      { value: "+30%", label: "retention" },
+      { value: "₹150Cr+", label: "AUM" }, { value: "FD · Bonds · P2P", label: "products" },
     ],
   },
 ];
