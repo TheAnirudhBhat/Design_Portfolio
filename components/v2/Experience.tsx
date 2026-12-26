@@ -3,7 +3,7 @@
 const experience = [
   {
     company: "slice",
-    logoText: "s", logoUrl: "https://slice.bank.in/favicon.ico",
+    logoText: "s", logoUrl: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/c4/28/e1c42858-b7f5-841a-2f77-8525ab82ec57/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
     logoColor: "#D30AD7",
     date: "Jan 2026 – Present",
     roles: [
@@ -18,7 +18,7 @@ const experience = [
   },
   {
     company: "MobiKwik",
-    logoText: "M", logoUrl: "https://www.mobikwik.com/assets/images/revampMBK/root_page/mbk_logo.png",
+    logoText: "M", logoUrl: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/9b/42/bd9b428c-cf33-1e16-0dc4-cb2888b06bef/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
     logoColor: "#00B9F5",
     date: "2022 – 2026",
     roles: [
