@@ -58,7 +58,7 @@ export function UpiCaseStudyContent() {
           <div className="v2-case-stats">
             
             <div><strong>+18%</strong><span>first txn rate</span></div>
-            <div><strong>10M+</strong><span>users at scale</span></div>
+            
           </div>
         </header>
 
@@ -120,7 +120,7 @@ export function UpiCaseStudyContent() {
         </section>
 
         <section className="v2-case-cta-block">
-          <p>Want the long version — with the failure-mode flows, the bank-API matrix, and the A/B numbers?</p>
+          <p>Want the long version — with the failure-mode flows and the A/B numbers?</p>
           <ContactCta />
         </section>
       </article>
@@ -140,10 +140,10 @@ export function EpfoCaseStudyContent() {
           <p className="v2-case-deck">
             Untangling Provident Fund withdrawals for millions of first-time
             digital users. Simplified a notoriously dense government flow,
-            cutting support tickets by 27% and lifting conversion by 12%.
+            conversion rose from 7% to 12% and retention improved by ~30%.
           </p>
           <div className="v2-case-stats">
-            <div><strong>FD · Bonds · P2P</strong><span>Xtra products</span></div>
+            <div><strong>7%→12%</strong><span>conversion</span></div><div><strong>+30%</strong><span>retention</span></div>
             <div><strong>+12%</strong><span>conversion lift</span></div>
           </div>
         </header>
@@ -229,7 +229,7 @@ export function XtraCaseStudyContent() {
           </p>
           <div className="v2-case-stats">
             <div><strong>₹150Cr+</strong><span>AUM</span></div>
-            <div><strong>FD · Bonds · P2P</strong><span>Xtra products</span></div>
+            <div><strong>7%→12%</strong><span>conversion</span></div><div><strong>+30%</strong><span>retention</span></div>
           </div>
         </header>
 
