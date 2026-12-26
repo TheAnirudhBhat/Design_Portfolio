@@ -21,7 +21,7 @@ export const projects = [
     id: "upi-onboarding",
     title: "UPI Onboarding",
     subtitle: "Where first-time users were dropping off — and what fixed it.",
-    role: "Product Designer · slice",
+    role: "Lead Product Designer · MobiKwik",
     href: "/work/upi-onboarding",
     accent: "#10B981",
     image: "/images/projects/upi-cover.jpg",
