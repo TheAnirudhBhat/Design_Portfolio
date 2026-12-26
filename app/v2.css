@@ -119,7 +119,7 @@
   display: none;
 }
 
-@media (max-width: 768px) { .v2-case-overlay { background: rgba(0, 0, 0, 0.35); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); } .v2-case-modal { margin: 0; width: 100%; border-radius: 24px 24px 0 0; padding-bottom: env(safe-area-inset-bottom); transition: height 0.35s ease, max-height 0.35s ease, border-radius 0.35s ease; } .v2-case-modal--expanded { height: 100dvh; max-height: 100dvh; border-radius: 0; } } @media (min-width: 769px) { .v2-case-overlay {
+@media (max-width: 768px) { .v2-case-overlay { background: rgba(0, 0, 0, 0.35); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); } .v2-case-modal { margin: 0; width: 100%; border-radius: 24px 24px 0 0; padding-bottom: env(safe-area-inset-bottom); transition: height 0.25s ease, max-height 0.25s ease, border-radius 0.25s ease; } .v2-case-modal--expanded { height: 100dvh; max-height: 100dvh; border-radius: 0; } } @media (min-width: 769px) { .v2-case-overlay {
     align-items: center;
   }
   .v2-case-modal {
@@ -381,7 +381,7 @@
 
 /* Top + bottom scroll fades inside the case-study modal — sticky to modal
    edges so the gradient stays put while content scrolls behind it. */
-@media (max-width: 768px) { .v2-case-fade { display: none; } } .v2-case-fade {
+@media (max-width: 768px) { .v2-layout::before, .v2-layout::after, .v2-case-fade, .v2-case-fade--top, .v2-case-fade--bottom { display: none !important; } } .v2-case-fade {
   position: sticky;
   left: 0;
   right: 0;
