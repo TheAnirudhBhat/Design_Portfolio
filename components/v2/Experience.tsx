@@ -3,7 +3,7 @@
 const experience = [
   {
     company: "slice",
-    logoText: "s",
+    logoText: "s", logoUrl: "https://slice.bank.in/favicon.ico",
     logoColor: "#D30AD7",
     date: "Jan 2026 – Present",
     roles: [
@@ -18,7 +18,7 @@ const experience = [
   },
   {
     company: "MobiKwik",
-    logoText: "M",
+    logoText: "M", logoUrl: "https://www.mobikwik.com/assets/images/revampMBK/root_page/mbk_logo.png",
     logoColor: "#00B9F5",
     date: "2022 – 2026",
     roles: [
@@ -27,15 +27,15 @@ const experience = [
     ],
     projects: [
       { name: "LENS", desc: "Personal finance dashboard for bank accounts. 10M+ users impacted, ↓40% support queries." },
-      { name: "Xtra 2.0", desc: "Savings & FD vertical. ₹150Cr+ AUM, +30% retention." },
-      { name: "EPFO Dashboard", desc: "Simplified PF withdrawal. 27% fewer support tickets." },
-      { name: "UPI Onboarding", desc: "First-time setup flow. 4.5x faster onboarding, +18% first txn." },
+      { name: "Xtra 2.0", desc: "Savings & FD vertical. ₹150Cr+ AUM." },
+      { name: "EPFO Dashboard", desc: "Simplified PF withdrawal. Conversion 7%→12%, retention ~+30%." },
+      { name: "UPI Onboarding", desc: "First-time setup flow. +18% first txn." },
       { name: "Design System", desc: "50+ components, ~80% adoption across product teams." },
     ],
   },
   {
     company: "Freelance",
-    logoText: "F",
+    logoText: "F", logoUrl: "",
     logoColor: "#888888",
     date: "2020 – 2022",
     roles: [
@@ -59,7 +59,7 @@ export default function Experience() {
           <div className="v2-exp-block" key={exp.company}>
             <div className="v2-exp-header">
               <div className="v2-exp-company-row">
-                <span className="v2-exp-logo" style={{ background: exp.logoColor }}>{exp.logoText}</span>
+                <span className="v2-exp-logo" style={{ background: exp.logoColor }}>{exp.logoUrl ? <img src={exp.logoUrl} alt={exp.company} style={{ width: "100%", height: "100%", objectFit: "contain" }} /> : exp.logoText}</span>
                 <h3 className="v2-exp-company">{exp.company}</h3>
               </div>
               <span className="v2-exp-date">{exp.date}</span>
