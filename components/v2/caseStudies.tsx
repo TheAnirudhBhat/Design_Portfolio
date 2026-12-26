@@ -123,7 +123,7 @@ export function LensCaseStudyContent() {
             <li><strong>10M+</strong> users on the framework</li>
             <li><strong>↓40%</strong> support queries on credit-card detail pages</li>
             <li>New card variants launchable in days instead of weeks</li>
-            <li>Framework reapplied at slice for credit-card surfaces post-2024</li>
+            <li>Framework later reapplied for credit-card surfaces</li>
           </ul>
         </section>
 
@@ -142,11 +142,11 @@ export function UpiCaseStudyContent() {
       <Cover id="upi-onboarding" />
       <article className="v2-case">
         <header className="v2-case-hero">
-          <p className="v2-case-meta">Senior Product Designer · slice · 2025–Present</p>
+          <p className="v2-case-meta">Lead Product Designer · MobiKwik</p>
           <h1 className="v2-case-title">UPI Onboarding</h1>
           <p className="v2-case-deck">
             Why first-time users were dropping off mid-setup — and what fixed
-            it. Redesigned the slice UPI signup flow, cutting onboarding time
+            it. Redesigned the MobiKwik UPI signup flow, cutting onboarding time
             by 4.5x and lifting first-transaction rate by 18%.
           </p>
           <div className="v2-case-stats">
@@ -162,7 +162,7 @@ export function UpiCaseStudyContent() {
             UPI is the default rail for digital payments in India, but
             first-time setup is dense — users have to verify a bank account,
             create a UPI PIN, and link a primary device, all gated by a
-            handful of regulator-mandated steps. At slice we were losing
+            handful of regulator-mandated steps. At MobiKwik we were losing
             users mid-flow at the bank-verification step, with drop-off
             spikes especially on lower-end devices and slower networks.
           </p>
