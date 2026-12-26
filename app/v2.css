@@ -103,7 +103,7 @@
   position: relative;
   width: 100%;
   max-width: 1080px;
-  max-height: 92vh;
+  height: 80dvh; max-height: 80dvh;
   margin: 0 16px 0;
   background: var(--v2-bg);
   border: 1px solid var(--v2-border);
