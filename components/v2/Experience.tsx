@@ -11,7 +11,7 @@ const experience = [
     ],
     projects: [
       { name: "UPI Payments", desc: "Leading end-to-end UPI payment flows across the slice app." },
-      { name: "Credit Card Management", desc: "Schema-driven detail pages for credit-card surfaces." },
+      { name: "Credit Card Management", desc: "Detail pages for credit-card surfaces." },
       { name: "Savings (FDs)", desc: "Designing the fixed deposit experience for first-time savers." },
       { name: "DLS 2.0", desc: "Contributing to slice's design system, 80+ components." },
     ],
@@ -26,7 +26,7 @@ const experience = [
       { title: "Product Designer", period: "2022 – 2024" },
     ],
     projects: [
-      { name: "LENS", desc: "Schema-driven detail page framework for credit cards. 10M+ users impacted, ↓40% support queries." },
+      { name: "LENS", desc: "Personal finance dashboard for bank accounts. 10M+ users impacted, ↓40% support queries." },
       { name: "Xtra 2.0", desc: "Savings & FD vertical. ₹150Cr+ AUM, +30% retention." },
       { name: "EPFO Dashboard", desc: "Simplified PF withdrawal. 27% fewer support tickets." },
       { name: "UPI Onboarding", desc: "First-time setup flow. 4.5x faster onboarding, +18% first txn." },
@@ -44,7 +44,7 @@ const experience = [
     projects: [
       { name: "D2C Startups", desc: "End-to-end product design for early-stage consumer brands." },
       { name: "Branding", desc: "Visual identity systems for 3 startups." },
-      { name: "Slyricly", desc: "Music discovery app — concept to shipped MVP." },
+      { name: "Slyricly", desc: "D2C stickers venture — 1,200+ orders." },
     ],
   },
 ];
