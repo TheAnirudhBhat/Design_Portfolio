@@ -43,99 +43,7 @@ function Cover({ id, fallback }: { id: string; fallback?: string }) {
   );
 }
 
-export function LensCaseStudyContent() {
-  return (
-    <>
-      <Cover id="lens" fallback="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1600&auto=format&fit=crop" />
-      <article className="v2-case">
-        <header className="v2-case-hero">
-          <p className="v2-case-meta">Lead Product Designer · MobiKwik · 2023–2024</p>
-          <h1 className="v2-case-title">LENS</h1>
-          <p className="v2-case-deck">
-            A schema-driven detail-page framework that gave structure to credit
-            card management at scale — used by 10M+ users, cut support queries
-            by ~40%.
-          </p>
-          <div className="v2-case-stats">
-            <div><strong>10M+</strong><span>users impacted</span></div>
-            <div><strong>↓40%</strong><span>support queries</span></div>
-            <div><strong>30+</strong><span>card variants supported</span></div>
-          </div>
-        </header>
-
-        <section className="v2-case-section">
-          <h2>The problem</h2>
-          <p>
-            MobiKwik&rsquo;s credit-card detail surface had grown to support
-            dozens of card variants — each with different fees, rewards,
-            eligibility rules, lifecycle states, and partner co-branding. The
-            single hand-coded layout wasn&rsquo;t scaling: every new card meant
-            new screens, new edge cases, and a backlog that always lost to
-            higher-priority work. Users couldn&rsquo;t find basic information
-            about their own card, support tickets piled up, and PMs were
-            blocked behind design every time a new variant launched.
-          </p>
-        </section>
-
-        <section className="v2-case-section">
-          <h2>Constraints</h2>
-          <ul>
-            <li>Card variants change quarterly — designs needed to update without engineering re-work.</li>
-            <li>The same surface served first-time card holders and power users with multiple cards.</li>
-            <li>Compliance reviewed every visual deviation, adding cycles to every change.</li>
-            <li>Mobile-first — the entire experience lives in a 360px column.</li>
-          </ul>
-        </section>
-
-        <section className="v2-case-section">
-          <h2>What I considered</h2>
-          <p>
-            <strong>Variant-specific layouts.</strong> Each card looks bespoke,
-            but maintenance breaks at every product launch.
-          </p>
-          <p>
-            <strong>One rigid layout, all fields visible.</strong> Fast to ship,
-            but information overload — most fields irrelevant for any given user.
-          </p>
-          <p>
-            <strong>A schema-driven framework</strong> (chosen). Each card type
-            declares a JSON schema that drives the UI. Sections render only when
-            data exists. Ordering follows priority rules. The same mobile
-            component handles every variant.
-          </p>
-        </section>
-
-        <section className="v2-case-section">
-          <h2>The decision</h2>
-          <p>
-            The schema approach won because it pushed product complexity off the
-            design canvas and into a system everyone could reason about. PMs
-            could ship new card variants without re-opening Figma. Support
-            queries dropped because each user only saw fields relevant to their
-            card. We could A/B test field ordering and visibility without
-            redrawing layouts.
-          </p>
-        </section>
-
-        <section className="v2-case-section">
-          <h2>Outcomes</h2>
-          <ul className="v2-case-outcomes">
-            <li><strong>10M+</strong> users on the framework</li>
-            <li><strong>↓40%</strong> support queries on credit-card detail pages</li>
-            <li>New card variants launchable in days instead of weeks</li>
-            <li>Framework later reapplied for credit-card surfaces</li>
-          </ul>
-        </section>
-
-        <section className="v2-case-cta-block">
-          <p>Want the long version with screens, schemas, and the parts I&rsquo;d redo?</p>
-          <MediumCta url="https://medium.com/mbk-blog/mobikwik-lens-a-product-design-case-study-79592d4e9a00" />
-        </section>
-      </article>
-    </>
-  );
-}
-
+export function LensCaseStudyContent() {   return (     <>       <Cover id="lens" fallback="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1600&auto=format&fit=crop" />       <article className="v2-case">         <header className="v2-case-hero">           <p className="v2-case-meta">Lead Product Designer · MobiKwik · 2023–2024</p>           <h1 className="v2-case-title">LENS</h1>           <p className="v2-case-deck">             A personal finance dashboard that brought bank accounts, balances             and transactions into one view — used by 10M+ users, cut support             queries by ~40%.           </p>           <div className="v2-case-stats">             <div><strong>10M+</strong><span>users impacted</span></div>             <div><strong>↓40%</strong><span>support queries</span></div>             <div><strong>30+</strong><span>banks supported</span></div>           </div>         </header>          <section className="v2-case-section">           <h2>The problem</h2>           <p>             People held money across multiple bank accounts, but balances and             transactions were scattered across apps and statements. Making             sense of it meant manual categorisation, and there was no single             view of where they stood. Track Your Bank Accounts, launched in             April 2023, set out to fix that with the Lens dashboard — one             unified view of their bank accounts.           </p>         </section>          <section className="v2-case-section">           <h2>Constraints</h2>           <ul>             <li>Accounts sit across different banks and account types — the dashboard had to bring them into one consistent view.</li>             <li>Balances and transactions needed to be scannable at a glance, without manual categorisation.</li>             <li>User testing with office workers showed the Monthly Summary added noise rather than clarity.</li>             <li>Mobile-first — the entire experience lives in a 360px column.</li>           </ul>         </section>          <section className="v2-case-section">           <h2>What I considered</h2>           <ul>             <li>               <strong>A separate view per bank account.</strong> Familiar, but               it keeps balances and transactions scattered — the very problem               Lens was meant to solve.             </li>             <li>               <strong>A Monthly Summary.</strong> It summarised the month, but               user testing with office workers showed it added noise rather               than clarity, so it was removed.             </li>             <li>               <strong>A unified Lens dashboard with a Statement View (chosen).</strong>               Bank accounts, balances and transactions in one view, with               statement-style detail when people needed to dig in.             </li>           </ul>         </section>          <section className="v2-case-section">           <h2>The decision</h2>           <p>             The Lens dashboard won because it gave people one unified view of             their bank accounts instead of another place to check. Testing             with office workers shaped the final product: the Monthly Summary             was removed, and a Statement View was added for people who wanted             transaction-level detail.           </p>         </section>          <section className="v2-case-section">           <h2>Outcomes</h2>           <ul>             <li>10M+ users on the Lens dashboard.</li>             <li>↓40% support queries after launch.</li>             <li>30+ banks supported in one unified view.</li>             <li>Track Your Bank Accounts launched in April 2023.</li>           </ul>         </section>          <ContactCta />       </article>     </>   ); }
 export function UpiCaseStudyContent() {
   return (
     <>
@@ -145,12 +53,10 @@ export function UpiCaseStudyContent() {
           <p className="v2-case-meta">Lead Product Designer · MobiKwik</p>
           <h1 className="v2-case-title">UPI Onboarding</h1>
           <p className="v2-case-deck">
-            Why first-time users were dropping off mid-setup — and what fixed
-            it. Redesigned the MobiKwik UPI signup flow, cutting onboarding time
-            by 4.5x and lifting first-transaction rate by 18%.
+            Why first-time users were dropping off mid-setup — and what fixed it. Redesigned the MobiKwik UPI signup flow, lifting first-transaction rate by 18%.
           </p>
           <div className="v2-case-stats">
-            <div><strong>4.5x</strong><span>faster onboarding</span></div>
+            
             <div><strong>+18%</strong><span>first txn rate</span></div>
             <div><strong>10M+</strong><span>users at scale</span></div>
           </div>
@@ -237,7 +143,7 @@ export function EpfoCaseStudyContent() {
             cutting support tickets by 27% and lifting conversion by 12%.
           </p>
           <div className="v2-case-stats">
-            <div><strong>↓27%</strong><span>support tickets</span></div>
+            <div><strong>FD · Bonds · P2P</strong><span>Xtra products</span></div>
             <div><strong>+12%</strong><span>conversion lift</span></div>
           </div>
         </header>
@@ -323,7 +229,7 @@ export function XtraCaseStudyContent() {
           </p>
           <div className="v2-case-stats">
             <div><strong>₹150Cr+</strong><span>AUM</span></div>
-            <div><strong>+30%</strong><span>retention</span></div>
+            <div><strong>FD · Bonds · P2P</strong><span>Xtra products</span></div>
           </div>
         </header>
 
