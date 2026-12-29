@@ -5,9 +5,9 @@ const experience = [
     company: "slice",
     logoText: "s", logoUrl: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/c4/28/e1c42858-b7f5-841a-2f77-8525ab82ec57/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg",
     logoColor: "#D30AD7",
-    date: "Jan 2026 – Present",
+    date: "Feb 2026 – Present",
     roles: [
-      { title: "Senior Product Designer", period: "Jan 2026 – Present" },
+      { title: "Senior Product Designer", period: "Feb 2026 – Present" },
     ],
     projects: [
       { name: "UPI Payments", desc: "Leading end-to-end UPI payment flows across the slice app." },
